@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Monedas</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <h1>Conversor de monedas Nacional</h1>
+
+
+    <section class="card-conversor">
+        <label for="pesos">Pesos CLP</label>
+        <input type="number" id="pesos" placeholder="25000">
+
+        <label for="moneda">Moneda a convertir:</label>
+        <select id="moneda">
+            <option value="dolar">Dólar</option>
+            <option value="euro">Euro</option>
+        </select>
+
+        <button id="btnBuscar" onclick="convertirMoneda()">Buscar</button>
+
+        <p id="resultado">Resultado: -</p>
+        <p id="error" class="error"></p>
+    </section>
+
+    <div class="grafico-container">
+        <canvas id="grafico"></canvas>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
